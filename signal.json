@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "id": "workflow_dispatch-48744918847",
-  "updated_at": "2026-12-11T08:27:04Z",
+  "id": "issue_comment-7614619346",
+  "updated_at": "2026-12-11T08:28:30Z",
   "repo": "ggjt1923/job-search-tracker",
-  "event": "workflow_dispatch",
-  "thread_number": 0,
-  "actor": "ezramuse1923",
-  "url": ""
+  "event": "issue_comment",
+  "thread_number": 10,
+  "actor": "claude[bot]",
+  "url": "https://github.com/ggjt1923/job-search-tracker/pull/10#issuecomment-7614619346"
 }
