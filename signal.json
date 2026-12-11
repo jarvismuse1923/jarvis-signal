@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "id": "issue_comment-7619091022",
-  "updated_at": "2026-12-11T11:35:30Z",
-  "repo": "ggjt1923/job-search-tracker",
-  "event": "issue_comment",
-  "thread_number": 22,
+  "id": "issues-6943851337",
+  "updated_at": "2026-12-11T11:51:16Z",
+  "repo": "ggjt1923/career-system-poc",
+  "event": "issues",
+  "thread_number": 202,
   "actor": "ezramuse1923",
-  "url": "https://github.com/ggjt1923/job-search-tracker/pull/22#issuecomment-7619091022"
+  "url": "https://github.com/ggjt1923/career-system-poc/issues/202"
 }
