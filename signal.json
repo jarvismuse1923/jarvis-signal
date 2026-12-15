@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "id": "pull_request-5834583808",
-  "updated_at": "2026-12-15T02:06:20Z",
+  "id": "issue_comment-7720718604",
+  "updated_at": "2026-12-15T02:07:09Z",
   "repo": "ggjt1923/career-system-poc",
-  "event": "pull_request",
+  "event": "issue_comment",
   "thread_number": 256,
-  "actor": "ezramuse1923",
-  "url": "https://github.com/ggjt1923/career-system-poc/pull/256"
+  "actor": "claude[bot]",
+  "url": "https://github.com/ggjt1923/career-system-poc/pull/256#issuecomment-7720718604"
 }
